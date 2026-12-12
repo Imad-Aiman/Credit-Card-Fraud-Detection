@@ -109,6 +109,7 @@ Try other classification algorithms and compare their results.
 Perform hyperparameter tuning and cross-validation.
 Save the trained model using joblib so it can be reused without retraining.
 Build a simple interface using Streamlit or Flask to test transaction records.
+
 Author
 Imad Aiman
 
